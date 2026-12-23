@@ -1,0 +1,24 @@
+ESTOQUE FÁCIL — VERSÃO WEB OFFLINE
+
+IMPORTANTE: esta pasta contém os arquivos do aplicativo web, não um APK.
+
+COMO COLOCAR NO AR
+1. Os arquivos precisam ser publicados uma vez em um endereço HTTPS (por exemplo, GitHub Pages).
+2. Abra esse endereço no Chrome do Galaxy A03s.
+3. Aguarde carregar, abra o menu ⋮ e escolha "Instalar app" ou "Adicionar à tela inicial".
+4. Abra o ícone instalado uma vez conectado para guardar os arquivos offline.
+5. Depois disso, as funções de estoque funcionam sem internet.
+
+CÂMERA
+O acesso à câmera exige endereço HTTPS e permissão concedida no Chrome.
+O leitor usa BarcodeDetector, que existe em versões compatíveis do Chrome Android. Se não estiver disponível, a pesquisa manual continua funcionando. QR Code e códigos de barras comuns são aceitos quando suportados pelo navegador.
+
+DADOS
+Os dados ficam no IndexedDB do próprio aparelho. Use Histórico > Exportar backup com frequência. O backup é um arquivo JSON. Restaurar acrescenta/registra os dados do arquivo; faça cópia antes de restaurar.
+
+LIMITAÇÕES DESTA VERSÃO
+- A leitura automática depende do suporte do Chrome ao BarcodeDetector.
+- Não há sincronização com outros aparelhos.
+- Não há login; qualquer pessoa com acesso ao celular pode registrar movimentações.
+- Para evitar perda, não limpe os dados do navegador nem desinstale o app sem exportar backup.
+- Esta é uma versão inicial para teste. Faça testes com dados fictícios antes do estoque real.
